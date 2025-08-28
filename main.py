@@ -183,8 +183,3 @@ def export_results():
 
 export_results()
 
-
-'''
-for i in branches:
-    print(i)
-'''
